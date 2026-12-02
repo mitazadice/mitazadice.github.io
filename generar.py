@@ -25,6 +25,7 @@ EXTENSIONES = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".jfif"}
 def nombre_bonito(stem: str) -> str:
     texto = re.sub(r"[_\-]+", " ", stem)
     texto = re.sub(r"(?<=[a-záéíóúñ])(?=[A-ZÁÉÍÓÚÑ0-9])", " ", texto)
+    texto = re.sub(r"(?<=[A-ZÁÉÍÓÚÑ])(?=[A-ZÁÉÍÓÚÑ][a-záéíóúñ])", " ", texto)  # "YAmigos" -> "Y Amigos"
     return " ".join(p[:1].upper() + p[1:] for p in texto.split())
 
 

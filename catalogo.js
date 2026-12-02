@@ -11,16 +11,16 @@ const CATALOGO = [
         "imagen": "img/Hiperrealistas/Bulbasaur.jpg"
       },
       {
+        "nombre": "Bulbasaur 1",
+        "imagen": "img/Hiperrealistas/Bulbasaur1.jpg"
+      },
+      {
         "nombre": "Charizard",
         "imagen": "img/Hiperrealistas/Charizard.jpg"
       },
       {
         "nombre": "Charmander",
         "imagen": "img/Hiperrealistas/Charmander.jpg"
-      },
-      {
-        "nombre": "Pikachi YAmigos",
-        "imagen": "img/Hiperrealistas/PikachiYAmigos.jpg"
       },
       {
         "nombre": "Pikachu",
@@ -37,6 +37,10 @@ const CATALOGO = [
       {
         "nombre": "Pikachu 4",
         "imagen": "img/Hiperrealistas/Pikachu4.jpg"
+      },
+      {
+        "nombre": "Pikachu Y Amigos",
+        "imagen": "img/Hiperrealistas/PikachuYAmigos.jpg"
       },
       {
         "nombre": "Squirtle",
@@ -211,6 +215,14 @@ const CATALOGO = [
         "imagen": "img/Varios/Entrenador.jpg"
       },
       {
+        "nombre": "Iniciales",
+        "imagen": "img/Varios/Iniciales.jpg"
+      },
+      {
+        "nombre": "Leyendas",
+        "imagen": "img/Varios/Leyendas.jpg"
+      },
+      {
         "nombre": "Mew",
         "imagen": "img/Varios/Mew.jpg"
       },
@@ -225,6 +237,10 @@ const CATALOGO = [
       {
         "nombre": "Poke 3",
         "imagen": "img/Varios/Poke3.jpg"
+      },
+      {
+        "nombre": "Portal",
+        "imagen": "img/Varios/Portal.jpg"
       }
     ]
   }
