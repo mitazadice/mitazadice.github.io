@@ -39,6 +39,10 @@ const CATALOGO = [
         "imagen": "img/Hiperrealistas/Pikachu4.jpg"
       },
       {
+        "nombre": "Pikachu 5",
+        "imagen": "img/Hiperrealistas/Pikachu5.jpg"
+      },
+      {
         "nombre": "Pikachu Y Amigos",
         "imagen": "img/Hiperrealistas/PikachuYAmigos.jpg"
       },
@@ -227,6 +231,10 @@ const CATALOGO = [
         "imagen": "img/Varios/Mew.jpg"
       },
       {
+        "nombre": "Paisaje",
+        "imagen": "img/Varios/Paisaje.jpg"
+      },
+      {
         "nombre": "Poke 1",
         "imagen": "img/Varios/Poke1.jpg"
       },
@@ -237,6 +245,10 @@ const CATALOGO = [
       {
         "nombre": "Poke 3",
         "imagen": "img/Varios/Poke3.jpg"
+      },
+      {
+        "nombre": "Pokemoniza",
+        "imagen": "img/Varios/Pokemoniza.jpg"
       },
       {
         "nombre": "Portal",
